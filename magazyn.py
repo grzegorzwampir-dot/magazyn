@@ -1,4 +1,4 @@
-%%writefile magazyn.py
+
 """
 Moduł zawierający czystą logikę biznesową zarządzania magazynem.
 Operuje wyłącznie na strukturach danych pandas DataFrame.
