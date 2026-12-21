@@ -1,4 +1,3 @@
-%%writefile app.py
 """
 Interfejs użytkownika w Streamlit do zarządzania stanami magazynowymi.
 """
